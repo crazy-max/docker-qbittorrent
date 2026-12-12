@@ -8,7 +8,7 @@ ARG LIBTORRENT_VERSION=2.1.3
 ARG LIBTORRENT_COMMIT=87b77c039e98200e0e7625ddc5bdc55b44c7f2c1
 
 # renovate: datasource=docker depName=alpine versioning=docker
-ARG ALPINE_VERSION=3.24
+ARG ALPINE_VERSION=3.25
 # renovate: datasource=docker depName=tonistiigi/xx versioning=docker
 ARG XX_VERSION=1.10.0
 
