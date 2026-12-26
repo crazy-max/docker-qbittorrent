@@ -1,8 +1,8 @@
 # syntax=docker/dockerfile:1
 
 # renovate: datasource=github-tags depName=qbittorrent/qBittorrent
-ARG QBITTORRENT_VERSION=5.3.1
-ARG QBITTORRENT_COMMIT=f3cfbccd42dc07e7aa174b525f6d6dfd2d0595a0
+ARG QBITTORRENT_VERSION=5.3.2
+ARG QBITTORRENT_COMMIT=63f379494f2a95a49a977b235e5f48f06e883877
 # renovate: datasource=github-tags depName=arvidn/libtorrent
 ARG LIBTORRENT_VERSION=2.1.3
 ARG LIBTORRENT_COMMIT=87b77c039e98200e0e7625ddc5bdc55b44c7f2c1
